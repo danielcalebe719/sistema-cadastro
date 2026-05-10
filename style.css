@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif; /* Define a fonte do texto como Arial e, se não houver, usa uma fonte sem serifa */
+    background-color: #f4f4f4; /* Define a cor de fundo da página */
+    display: flex; /* Ativa o Flexbox para facilitar o alinhamento dos elementos */
+    justify-content: center; /* Centraliza o conteúdo na horizontal */
+    align-items: center; /* Centraliza o conteúdo na vertical */
+    height: 100vh; /* Faz o body ocupar toda a altura da tela */
+    margin: 0; /* Remove a margem padrão do navegador */
+}
+
+.container {
+    background-color: #fff; /* Define o fundo da caixa como branco */
+    padding: 20px; /* Adiciona espaço interno de 20px em todos os lados */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Adiciona sombra ao redor da caixa */
+    width: 300px; /* Define a largura da caixa */
+    border-radius: 8px; /* Arredonda os cantos da caixa */
+}
+
+h1 {
+    text-align: center; /* Centraliza o texto do título */
+    color: #333; /* Define a cor do texto do título */
+}
+
+label {
+    display: block; /* Faz o label ocupar uma linha inteira */
+    margin: 10px 0 5px; /* Define margens: 10px em cima, 0 nas laterais e 5px embaixo */
+}
+
+input {
+    width: 100%; /* Faz o campo ocupar toda a largura disponível */
+    padding: 8px; /* Adiciona espaço interno dentro do campo */
+    margin-bottom: 15px; /* Adiciona espaço abaixo de cada campo */
+    border: 1px solid #ccc; /* Define uma borda cinza clara */
+    border-radius: 4px; /* Arredonda os cantos do campo */
+}
+
+button {
+    width: 100%; /* Faz o botão ocupar toda a largura disponível */
+    padding: 10px; /* Adiciona espaço interno no botão */
+    background-color: #4CAF50; /* Define a cor de fundo do botão */
+    color: white; /* Define a cor do texto do botão */
+    border: none; /* Remove a borda padrão do botão */
+    border-radius: 4px; /* Arredonda os cantos do botão */
+    cursor: pointer; /* Muda o cursor para uma mãozinha ao passar sobre o botão */
+}
+
+button:hover {
+    background-color: #45a049; /* Altera a cor do botão quando o mouse passar por cima */
+}
